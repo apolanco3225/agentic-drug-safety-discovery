@@ -5,3 +5,7 @@
 */runs
 *.pyc
 
+
+# secrets
+.env
+*.env
